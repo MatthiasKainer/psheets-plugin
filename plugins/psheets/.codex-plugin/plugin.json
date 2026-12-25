@@ -1,10 +1,10 @@
 {
   "name": "psheets",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Make, change and share spreadsheets. End-to-end encrypted, no account.",
   "author": { "name": "Matthias Kainer Holding UG (haftungsbeschränkt)", "url": "https://psheets.fyi" },
   "homepage": "https://psheets.fyi",
-  "repository": "https://github.com/MatthiasKainer/pfusch-sheet",
+  "repository": "https://github.com/MatthiasKainer/psheets-plugin",
   "skills": "./skills/",
   "mcpServers": "./.mcp.json",
   "interface": {
