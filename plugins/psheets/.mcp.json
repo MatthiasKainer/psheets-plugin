@@ -1,5 +1,5 @@
 {
   "mcpServers": {
-    "psheets": { "type": "stdio", "command": "npx", "args": ["-y", "psheets-mcp"] }
+    "psheets": { "type": "stdio", "command": "npx", "args": ["-y", "psheets-mcp@latest"] }
   }
 }
