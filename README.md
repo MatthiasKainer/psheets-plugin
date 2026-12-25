@@ -4,11 +4,9 @@ Say what you need and get a spreadsheet with a link: change it together, live, i
 
 Needs [Node.js](https://nodejs.org) and the ChatGPT desktop app or Codex. It does not run on chatgpt.com, because it works on your computer: that way the server cannot read your sheets.
 
-**Easiest:** paste this into the ChatGPT desktop app and allow it to run the commands:
+**Easiest:** paste this into a chat in the ChatGPT desktop app and allow it:
 
-> Install the pSheets plugin for me. Run these two commands on my computer, then tell me to restart the app:
-> `npx -y @openai/codex plugin marketplace add MatthiasKainer/psheets-plugin`
-> `npx -y @openai/codex plugin add psheets@psheets`
+> Add the marketplace repo MatthiasKainer/psheets-plugin and add the psheets plugin
 
 **With Codex installed,** in a terminal:
 
@@ -17,4 +15,4 @@ codex plugin marketplace add MatthiasKainer/psheets-plugin
 codex plugin add psheets@psheets
 ```
 
-Restart the ChatGPT app, start a new chat (choose Work if you see Chat and Work), and write: "Make a budget for our move in pSheets, 3,000 euros at most."
+Then start a new chat (choose Work if you see Chat and Work; if pSheets is not there, restart the app) and write: "Make a budget for our move in pSheets, 3,000 euros at most."
