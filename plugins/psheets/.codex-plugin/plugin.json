@@ -1,0 +1,22 @@
+{
+  "name": "psheets",
+  "version": "1.0.1",
+  "description": "Make, change and share spreadsheets. End-to-end encrypted, no account.",
+  "author": { "name": "Matthias Kainer Holding UG (haftungsbeschränkt)", "url": "https://psheets.fyi" },
+  "homepage": "https://psheets.fyi",
+  "repository": "https://github.com/MatthiasKainer/pfusch-sheet",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "pSheets",
+    "shortDescription": "Spreadsheets you just say",
+    "longDescription": "Say what you need and get a spreadsheet with a link: change it together, live, in any browser. Nobody needs an account. Sheets are end-to-end encrypted; this program runs on your computer, so the server cannot read them. Needs Node.js.",
+    "developerName": "Matthias Kainer Holding UG (haftungsbeschränkt)",
+    "category": "Productivity",
+    "capabilities": ["Read", "Write"],
+    "websiteURL": "https://psheets.fyi",
+    "defaultPrompt": ["Make a budget for our move in pSheets, 3,000 euros at most."],
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png"
+  }
+}
